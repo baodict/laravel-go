@@ -6,10 +6,30 @@ This repository hosts `baodict/laravel-go`, an application project that uses Lar
 
 - [Laravel Go on Laravel.com](https://laravel.com/go)
 - [Laravel Go framework source](https://github.com/laravel/go-framework)
+- [Official application starter v0.3.0](https://github.com/laravel/go/tree/v0.3.0)
 
-## Project status
+## Local development
 
-The repository currently contains project information. Source code, releases, and installation instructions are pending.
+Install Go 1.27 or later, a Node.js version listed in `package.json`, and PostgreSQL. Start PostgreSQL and create the `laravel` database, or set `DATABASE_URL` in `.env` to match your local server.
+
+```sh
+go run . key:generate
+npm ci
+go run . migrate
+npm run dev
+```
+
+`key:generate` creates `.env` from `.env.example` and sets the application key. If you need to change the database connection, edit `.env` before running migrations. The development server serves the welcome page at `http://127.0.0.1:8000`.
+
+## Checks
+
+```sh
+npm run build
+npm run types:check
+go test ./...
+```
+
+The Go feature tests use PostgreSQL. The role configured in `DATABASE_URL` needs permission to create test databases.
 
 ## Feedback and contributions
 
