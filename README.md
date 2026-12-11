@@ -1,6 +1,11 @@
-# Laravel for Go
+# laravel-go
 
-Laravel for Go is a project that aims to bring Laravel-inspired web development conventions to the Go ecosystem. This is the project's official repository.
+This repository hosts `baodict/laravel-go`, an application project that uses Laravel Go, the full-stack web framework developed by Laravel.
+
+## Framework resources
+
+- [Laravel Go on Laravel.com](https://laravel.com/go)
+- [Laravel Go framework source](https://github.com/laravel/go-framework)
 
 ## Project status
 
