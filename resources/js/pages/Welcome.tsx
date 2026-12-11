@@ -1,4 +1,4 @@
-import { Head } from '@inertiajs/react';
+import { Head, Link } from '@inertiajs/react';
 
 import { GoArtwork } from '../welcome/artwork';
 
@@ -72,6 +72,13 @@ export default function Welcome({ laravelVersion }: Props) {
                             <p className="mt-6 text-[#706f6c] lg:mt-8 dark:text-[#A1A09A]">
                                 Laravel Go v{laravelVersion}
                             </p>
+                            <Link
+                                href="/users"
+                                lang="vi"
+                                className="mt-3 inline-block font-medium underline underline-offset-4"
+                            >
+                                Quản lý người dùng
+                            </Link>
                         </div>
 
                         <div className="relative -mb-px aspect-[335/364] w-full shrink-0 overflow-hidden rounded-t-lg lg:mb-0 lg:-ml-px lg:aspect-auto lg:w-[438px] lg:rounded-t-none lg:rounded-r-lg">

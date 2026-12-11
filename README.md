@@ -31,6 +31,17 @@ go test ./...
 
 The Go feature tests use PostgreSQL. The role configured in `DATABASE_URL` needs permission to create test databases.
 
+## User management
+
+Apply the migrations and create an administrator account from the console.
+
+```sh
+go run . migrate
+go run . user:create-admin
+```
+
+Sign in at `/login` and open `/users` to search, add, edit, or delete member accounts. Administrator accounts are provisioned from the console and appear as read-only in the user list. Existing accounts have the member role after migration.
+
 ## Feedback and contributions
 
 Use [GitHub Issues](https://github.com/baodict/laravel-go/issues) to suggest features or ask project questions. When proposing a feature, describe the problem it solves and include a short Go example if it helps explain the intended behavior.
